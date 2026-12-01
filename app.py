@@ -91,15 +91,28 @@ h1, h2, h3 {
 
 [data-testid="stChatMessage"] {
     background: #fffdf8;
+    color: #111827 !important;
     border-radius: 18px;
     border: 1px solid #f2e3c8;
     padding: 10px;
 }
 
+[data-testid="stChatMessage"] p,
+[data-testid="stChatMessage"] span,
+[data-testid="stChatMessage"] div {
+    color: #111827 !important;
+}
+
 [data-testid="stChatInput"] {
     background: white;
+    color: #111827 !important;
     border: 2px solid #e8cb8f;
     border-radius: 25px;
+}
+
+[data-testid="stChatInput"] textarea,
+[data-testid="stChatInput"] input {
+    color: #111827 !important;
 }
 
 </style>

@@ -72,7 +72,7 @@ header, footer {
 }
 
 h1, h2, h3 {
-    color: #8b663c !important;
+    color: #222222 !important;
 }
 
 .stButton button {

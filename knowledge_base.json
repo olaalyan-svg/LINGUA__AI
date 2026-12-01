@@ -1,0 +1,458 @@
+{
+    "greetings": {
+        "title": "التحيات Greetings",
+        "explanation": "نستخدم التحيات عند مقابلة الأشخاص أو توديعهم.",
+        "examples": [
+            {
+                "english": "Hello",
+                "arabic": "مرحباً"
+            },
+            {
+                "english": "Good morning",
+                "arabic": "صباح الخير"
+            },
+            {
+                "english": "Good afternoon",
+                "arabic": "مساء الخير"
+            },
+            {
+                "english": "Good evening",
+                "arabic": "مساء الخير"
+            },
+            {
+                "english": "Goodbye",
+                "arabic": "إلى اللقاء"
+            },
+            {
+                "english": "See you later",
+                "arabic": "أراك لاحقاً"
+            }
+        ],
+        "practice": {
+            "question": "How do you say صباح الخير?",
+            "options": [
+                "Good morning",
+                "Goodbye",
+                "Hello"
+            ],
+            "answer": "Good morning"
+        }
+    },
+    "alphabet": {
+        "title": "الأبجدية Alphabet",
+        "explanation": "تتكون الأبجدية الإنجليزية من 26 حرفاً، وتنقسم إلى حروف كبيرة وصغيرة.",
+        "examples": [
+            {
+                "english": "A a - Apple",
+                "arabic": "تفاحة"
+            },
+            {
+                "english": "B b - Book",
+                "arabic": "كتاب"
+            },
+            {
+                "english": "C c - Cat",
+                "arabic": "قطة"
+            },
+            {
+                "english": "D d - Dog",
+                "arabic": "كلب"
+            },
+            {
+                "english": "E e - Egg",
+                "arabic": "بيضة"
+            },
+            {
+                "english": "F f - Fish",
+                "arabic": "سمكة"
+            }
+        ],
+        "practice": {
+            "question": "How many letters are in the English alphabet?",
+            "options": [
+                "24",
+                "26",
+                "28"
+            ],
+            "answer": "26"
+        }
+    },
+    "numbers": {
+        "title": "الأرقام Numbers",
+        "explanation": "نستخدم الأرقام للعد والتعبير عن الكميات والأعمار.",
+        "examples": [
+            {
+                "english": "One",
+                "arabic": "واحد"
+            },
+            {
+                "english": "Two",
+                "arabic": "اثنان"
+            },
+            {
+                "english": "Three",
+                "arabic": "ثلاثة"
+            },
+            {
+                "english": "Four",
+                "arabic": "أربعة"
+            },
+            {
+                "english": "Five",
+                "arabic": "خمسة"
+            },
+            {
+                "english": "Ten",
+                "arabic": "عشرة"
+            },
+            {
+                "english": "Twenty",
+                "arabic": "عشرون"
+            }
+        ],
+        "practice": {
+            "question": "What is the English word for خمسة?",
+            "options": [
+                "Four",
+                "Five",
+                "Six"
+            ],
+            "answer": "Five"
+        }
+    },
+    "introduction": {
+        "title": "التعارف Introduction",
+        "explanation": "نستخدم هذه العبارات للتعريف عن أنفسنا والسؤال عن الآخرين.",
+        "examples": [
+            {
+                "english": "What is your name?",
+                "arabic": "ما اسمك؟"
+            },
+            {
+                "english": "My name is Sara.",
+                "arabic": "اسمي سارة."
+            },
+            {
+                "english": "How old are you?",
+                "arabic": "كم عمرك؟"
+            },
+            {
+                "english": "I am 20 years old.",
+                "arabic": "عمري 20 سنة."
+            },
+            {
+                "english": "Where are you from?",
+                "arabic": "من أين أنت؟"
+            },
+            {
+                "english": "I am from Syria.",
+                "arabic": "أنا من سوريا."
+            }
+        ],
+        "practice": {
+            "question": "How do you answer: What is your name?",
+            "options": [
+                "My name is Ali",
+                "I am happy",
+                "Good morning"
+            ],
+            "answer": "My name is Ali"
+        }
+    },
+    "pronouns": {
+        "title": "الضمائر Personal Pronouns",
+        "explanation": "نستخدم الضمائر بدلاً من الأسماء لتجنب تكرارها.",
+        "examples": [
+            {
+                "english": "I",
+                "arabic": "أنا"
+            },
+            {
+                "english": "You",
+                "arabic": "أنت"
+            },
+            {
+                "english": "He",
+                "arabic": "هو"
+            },
+            {
+                "english": "She",
+                "arabic": "هي"
+            },
+            {
+                "english": "It",
+                "arabic": "هو أو هي لغير العاقل"
+            },
+            {
+                "english": "We",
+                "arabic": "نحن"
+            },
+            {
+                "english": "They",
+                "arabic": "هم / هن"
+            }
+        ],
+        "practice": {
+            "question": "Sara is a student. Choose the correct pronoun.",
+            "options": [
+                "He",
+                "She",
+                "They"
+            ],
+            "answer": "She"
+        }
+    },
+    "verb_to_be": {
+        "title": "فعل To Be",
+        "explanation": "نستخدم Am وIs وAre للربط بين الفاعل والمعلومة التي تصفه.",
+        "examples": [
+            {
+                "english": "I am a student.",
+                "arabic": "أنا طالبة."
+            },
+            {
+                "english": "He is happy.",
+                "arabic": "هو سعيد."
+            },
+            {
+                "english": "She is a teacher.",
+                "arabic": "هي معلمة."
+            },
+            {
+                "english": "We are friends.",
+                "arabic": "نحن أصدقاء."
+            },
+            {
+                "english": "They are students.",
+                "arabic": "هم طلاب."
+            }
+        ],
+        "practice": {
+            "question": "I ___ happy.",
+            "options": [
+                "am",
+                "is",
+                "are"
+            ],
+            "answer": "am"
+        }
+    },
+    "articles": {
+        "title": "أدوات التنكير A / An",
+        "explanation": "نستخدم A وAn مع الاسم المفرد المعدود غير المحدد. يعتمد الاختيار على الصوت الأول للكلمة.",
+        "examples": [
+            {
+                "english": "A book",
+                "arabic": "كتاب"
+            },
+            {
+                "english": "A car",
+                "arabic": "سيارة"
+            },
+            {
+                "english": "An apple",
+                "arabic": "تفاحة"
+            },
+            {
+                "english": "An egg",
+                "arabic": "بيضة"
+            },
+            {
+                "english": "An orange",
+                "arabic": "برتقالة"
+            }
+        ],
+        "practice": {
+            "question": "Choose the correct article: ___ apple",
+            "options": [
+                "A",
+                "An",
+                "Are"
+            ],
+            "answer": "An"
+        }
+    },
+    "family": {
+        "title": "العائلة Family",
+        "explanation": "نتعلم أسماء أفراد العائلة باللغة الإنجليزية.",
+        "examples": [
+            {
+                "english": "Mother",
+                "arabic": "أم"
+            },
+            {
+                "english": "Father",
+                "arabic": "أب"
+            },
+            {
+                "english": "Sister",
+                "arabic": "أخت"
+            },
+            {
+                "english": "Brother",
+                "arabic": "أخ"
+            },
+            {
+                "english": "Grandmother",
+                "arabic": "جدة"
+            },
+            {
+                "english": "Grandfather",
+                "arabic": "جد"
+            },
+            {
+                "english": "Uncle",
+                "arabic": "عم أو خال"
+            },
+            {
+                "english": "Aunt",
+                "arabic": "عمة أو خالة"
+            }
+        ],
+        "practice": {
+            "question": "What does Mother mean?",
+            "options": [
+                "أخت",
+                "أم",
+                "جدة"
+            ],
+            "answer": "أم"
+        }
+    },
+    "demonstratives": {
+        "title": "أسماء الإشارة Demonstratives",
+        "explanation": "نستخدم أسماء الإشارة لتحديد الأشخاص والأشياء حسب القرب والبعد والعدد.",
+        "examples": [
+            {
+                "english": "This",
+                "arabic": "هذا أو هذه للقريب المفرد"
+            },
+            {
+                "english": "That",
+                "arabic": "ذلك أو تلك للبعيد المفرد"
+            },
+            {
+                "english": "These",
+                "arabic": "هؤلاء أو هذه للقريب الجمع"
+            },
+            {
+                "english": "Those",
+                "arabic": "أولئك أو تلك للبعيد الجمع"
+            }
+        ],
+        "practice": {
+            "question": "Which word refers to nearby plural objects?",
+            "options": [
+                "This",
+                "Those",
+                "These"
+            ],
+            "answer": "These"
+        }
+    },
+    "have_has": {
+        "title": "قاعدة Have / Has",
+        "explanation": "نستخدم Have وHas للتعبير عن الملكية. نستخدم Has مع He وShe وIt، ونستخدم Have مع I وYou وWe وThey.",
+        "examples": [
+            {
+                "english": "I have a book.",
+                "arabic": "لدي كتاب."
+            },
+            {
+                "english": "She has a bag.",
+                "arabic": "لديها حقيبة."
+            },
+            {
+                "english": "He has a car.",
+                "arabic": "لديه سيارة."
+            },
+            {
+                "english": "They have a house.",
+                "arabic": "لديهم منزل."
+            }
+        ],
+        "practice": {
+            "question": "She ___ a cat.",
+            "options": [
+                "have",
+                "has",
+                "are"
+            ],
+            "answer": "has"
+        }
+    },
+    "vocabulary": {
+        "title": "المفردات Vocabulary",
+        "explanation": "نتعلم كلمات إنجليزية شائعة تساعدنا في الحياة اليومية.",
+        "examples": [
+            {
+                "english": "Beautiful",
+                "arabic": "جميل"
+            },
+            {
+                "english": "Happy",
+                "arabic": "سعيد"
+            },
+            {
+                "english": "School",
+                "arabic": "مدرسة"
+            },
+            {
+                "english": "Book",
+                "arabic": "كتاب"
+            },
+            {
+                "english": "Friend",
+                "arabic": "صديق"
+            },
+            {
+                "english": "Water",
+                "arabic": "ماء"
+            },
+            {
+                "english": "Food",
+                "arabic": "طعام"
+            }
+        ],
+        "practice": {
+            "question": "What does Book mean?",
+            "options": [
+                "قلم",
+                "كتاب",
+                "مدرسة"
+            ],
+            "answer": "كتاب"
+        }
+    },
+    "sentence_structure": {
+        "title": "تركيب الجملة Sentence Structure",
+        "explanation": "تتكون الجملة الإنجليزية البسيطة غالباً من فاعل ثم فعل ثم مفعول به أو تكملة.",
+        "examples": [
+            {
+                "english": "I love English.",
+                "arabic": "أنا أحب الإنجليزية."
+            },
+            {
+                "english": "She reads a book.",
+                "arabic": "هي تقرأ كتاباً."
+            },
+            {
+                "english": "He plays football.",
+                "arabic": "هو يلعب كرة القدم."
+            },
+            {
+                "english": "They study English.",
+                "arabic": "هم يدرسون الإنجليزية."
+            }
+        ],
+        "practice": {
+            "question": "Choose the correct sentence.",
+            "options": [
+                "I English love.",
+                "I love English.",
+                "Love I English."
+            ],
+            "answer": "I love English."
+        }
+    }
+}

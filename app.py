@@ -213,24 +213,6 @@ if question:
 
 st.divider()
 
-st.markdown("### 📚 استكشف دروسك")
-
-cols = st.columns(2)
-
-for index, (topic, lesson) in enumerate(knowledge_base.items()):
-    with cols[index % 2]:
-        if st.button(lesson["title"], key=f"lesson_{topic}",
-                     use_container_width=True):
-            st.session_state.messages.append({
-                "role": "user",
-                "content": f"أريد درس {lesson['title']}"
-            })
-            st.session_state.messages.append({
-                "role": "assistant",
-                "content": lesson["explanation"]
-            })
-            st.rerun()
-
 st.markdown("""
 <div style="text-align:center; padding:25px; color:#a18a69;">
     Made with 💛 for English learners

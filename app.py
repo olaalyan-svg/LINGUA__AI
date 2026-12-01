@@ -6,8 +6,8 @@ import os
 
 PROJECT_PATH = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
-MODEL_PATH = os.path.join(PROJECT_PATH, "models", "lingua_svm_model.pkl")
-KB_PATH = os.path.join(PROJECT_PATH, "app", "knowledge_base.json")
+MODEL_PATH = os.path.join(PROJECT_PATH,  "lingua_svm_model.pkl")
+KB_PATH = os.path.join(PROJECT_PATH, , "knowledge_base.json")
 
 model = joblib.load(MODEL_PATH)
 
